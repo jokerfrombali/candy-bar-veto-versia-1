@@ -1,0 +1,9 @@
+# большие исходники с Drive: фото уже лежат в wp-content/uploads (оригиналы + размеры)
+import/src/photos_part_01.zip
+import/photos_raw/
+import/catpages/
+import/import.php
+ref/
+site/
+.DS_Store
+*.log

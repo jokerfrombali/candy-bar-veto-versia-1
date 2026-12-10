@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "message": "dataReceived",
+  "data": {
+    "categories": [
+      {
+        "name": "Десерты с логотипом",
+        "url": "/catalog/vse-deserty-s-logotipom",
+        "image": "/upload/iblock/944/hk027m2ewi2nsprx97l2c3exmnbiqaoq.jpg"
+      },
+      {
+        "name": "Подарки на день рождения",
+        "url": "/catalog/sladkie-podarochnye-nabory/nabory-na-den-rozhdeniya",
+        "image": "/upload/iblock/d5f/vecbh1u4j0m1cqjsno2tecw4yxbagy0o.jpg"
+      },
+      {
+        "name": "Каталог десертов",
+        "url": "/catalog/",
+        "image": "/upload/iblock/344/aeh53me9ybnlnv99ljddu02c0zv5adve.jpg"
+      },
+      {
+        "name": "Десерты с фотографиями",
+        "url": "/catalog/deserty-s-fotografiyami",
+        "image": "/upload/iblock/0ba/ta065rhpgi3cp6ejq9nv3a7gsbxxmvzw.jpg"
+      },
+      {
+        "name": "Торты с логотипом",
+        "url": "/catalog/torty/s-logotipom",
+        "image": "/upload/iblock/8ad/08jijwi1l24jlavydohrwjb3cbyaoiul.jpg"
+      },
+      {
+        "name": "Примеры работ",
+        "url": "/projects/",
+        "image": "/upload/iblock/dbb/aisu1lpiq1thzlh1cudbidknx2ja7bb8.jpg"
+      }
+    ],
+    "total": 6
+  }
+}

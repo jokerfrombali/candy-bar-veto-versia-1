@@ -1,0 +1,147 @@
+[
+  {
+    "id": "283",
+    "name": "Оформление кендибаров",
+    "code": "oformlenie-candybarov",
+    "description": "",
+    "previewImage": "/upload/iblock/175/2ja9yf7p15f8cntnmf25cehbh7yfp6p7.jpg",
+    "detailImage": "/upload/iblock/175/2ja9yf7p15f8cntnmf25cehbh7yfp6p7.jpg",
+    "parentId": 0,
+    "depth": "1",
+    "children": [
+      {
+        "id": "284",
+        "name": "Для компаний",
+        "code": "dlya-kompanii",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "283",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "285",
+        "name": "На день рождения",
+        "code": "na-den-rozhdenia",
+        "description": "",
+        "previewImage": "/upload/iblock/d5e/nt14e6exjuxedz3e6oxcxe417nahmkdc.jpg",
+        "detailImage": "",
+        "parentId": "283",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "286",
+        "name": "На свадьбу",
+        "code": "na-svadby",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "283",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "287",
+        "name": "Для автосалонов",
+        "code": "dlya-avtosalonov",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "283",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "288",
+        "name": "Для детей",
+        "code": "detskie-prazdniki",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "283",
+        "depth": "2",
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "289",
+    "name": "Выездной кейтеринг",
+    "code": "keytering",
+    "description": "",
+    "previewImage": "/upload/iblock/782/e5g5xm1dga32qddvpztmuv8619om3jhu.jpg",
+    "detailImage": "/upload/iblock/782/e5g5xm1dga32qddvpztmuv8619om3jhu.jpg",
+    "parentId": 0,
+    "depth": "1",
+    "children": []
+  },
+  {
+    "id": "290",
+    "name": "Корпоративные десерты",
+    "code": "korporativnie-podarochnie-nabory",
+    "description": "Корпоративный подарок должен быть необычным и запоминающимся.&nbsp;<a href=\"/catalog/vse-deserty-s-logotipom/\"><span style=\"color: #a763a9;\">Брендированные десерты</span></a>, оформленные в вашем фирменном стиле подчеркнут солидность компании и ваше уважение к клиентам и партнерам. Сделав заказ у нас, вы получаете индивидуальный подход, персонального менеджера, приятные цены, быстрое и качественное выполнение заказа. Мы изготовим подарочные наборы с вашим логотипом любой сложности - здесь вы можете посмотреть примеры наших работ.",
+    "previewImage": "/upload/iblock/627/kqkragiq62ll6qjnaa0pzeii1gvn4112.jpg",
+    "detailImage": "/upload/iblock/627/kqkragiq62ll6qjnaa0pzeii1gvn4112.jpg",
+    "parentId": 0,
+    "depth": "1",
+    "children": [
+      {
+        "id": "291",
+        "name": "Макаруны",
+        "code": "makaruni-s-logo",
+        "description": "",
+        "previewImage": "/upload/iblock/850/e3q9tdqo9yej2vog5ptqr67px3gnrce3.jpg",
+        "detailImage": "",
+        "parentId": "290",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "292",
+        "name": "Капкейки",
+        "code": "kapkeiky-s-logo",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "290",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "293",
+        "name": "Печенье",
+        "code": "pechene-s-logo",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "290",
+        "depth": "2",
+        "children": []
+      },
+      {
+        "id": "294",
+        "name": "Кейк попсы",
+        "code": "keyk-popsy-s-logo",
+        "description": "",
+        "previewImage": "",
+        "detailImage": "",
+        "parentId": "290",
+        "depth": "2",
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "295",
+    "name": "Корпоративные торты на заказ - примеры нашей работы",
+    "code": "torty-s-logotipami",
+    "description": "",
+    "previewImage": "/upload/iblock/6df/mimn8vxp8gfpngddvhi7tx1zwaqibnpw.jpg",
+    "detailImage": "/upload/iblock/6df/mimn8vxp8gfpngddvhi7tx1zwaqibnpw.jpg",
+    "parentId": 0,
+    "depth": "1",
+    "children": []
+  }
+]

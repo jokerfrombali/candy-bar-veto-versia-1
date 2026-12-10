@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "dataReceived",
+  "data": [
+    {
+      "name": "Вконтакте",
+      "url": "https://vk.com/candybar_ru",
+      "image": "/upload/iblock/4a6/twyask6acbvqf8gmv2eye6ppzhi6ek4v.png"
+    }
+  ]
+}

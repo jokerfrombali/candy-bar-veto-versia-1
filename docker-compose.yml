@@ -1,0 +1,47 @@
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: candybar
+      MARIADB_USER: candybar
+      MARIADB_PASSWORD: candybar
+      MARIADB_ROOT_PASSWORD: root
+    volumes: [db:/var/lib/mysql]
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on: [db]
+    ports: ["8090:80"]
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: candybar
+      WORDPRESS_DB_PASSWORD: candybar
+      WORDPRESS_DB_NAME: candybar
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_MEMORY_LIMIT','512M');
+        define('FS_METHOD','direct');
+    volumes:
+      - wp:/var/www/html
+      - ./theme:/var/www/html/wp-content/themes/candybar
+      - ./wp-content/uploads:/var/www/html/wp-content/uploads
+      - ./theme/assets/images:/var/www/html/images:ro
+      - ./static/upload:/var/www/html/upload:ro
+      - ./import:/import
+  cli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    depends_on: [db, wordpress]
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: candybar
+      WORDPRESS_DB_PASSWORD: candybar
+      WORDPRESS_DB_NAME: candybar
+    volumes:
+      - wp:/var/www/html
+      - ./theme:/var/www/html/wp-content/themes/candybar
+      - ./wp-content/uploads:/var/www/html/wp-content/uploads
+      - ./import:/import
+    entrypoint: wp
+    profiles: [cli]
+volumes: { db: {}, wp: {} }

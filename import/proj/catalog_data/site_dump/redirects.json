@@ -1,0 +1,946 @@
+{
+  "success": true,
+  "message": "dataReceived",
+  "data": [
+    {
+      "from": "/catalog/podarki-na-novyy-god/novogodnie-makaruny/makaruny-kakoy-ty-v-novom-godu-4sht/",
+      "to": "/catalog/podarki-na-novyy-god/novogodnie-makaruny",
+      "status": 301
+    },
+    {
+      "from": "/catalog/podarki-na-novyy-god/novogodnie-makaruny/nabor-makarunov-yarkiy-novyy-god-4-sht/",
+      "to": "/catalog/podarki-na-novyy-god/novogodnie-makaruny/",
+      "status": 301
+    },
+    {
+      "from": "/info/brands/",
+      "to": "/brands/",
+      "status": 301
+    },
+    {
+      "from": "/product/makaruny-zelenye-myatnye",
+      "to": "/product/makaruny-svetlo-zelenye-myatnye",
+      "status": 500
+    },
+    {
+      "from": "/product/piramida-5-yarusov-55-kapkeykov-",
+      "to": "/product/piramida-5-yarusov-55-kapkeykov",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene-s-pechatyu/",
+      "to": "/catalog/pechene/s-vashimi-foto-i-nadpisyami-2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene-figurnoe/",
+      "to": "/catalog/pechene/figurnoe",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene-imbirnoe/",
+      "to": "/catalog/pechene/",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene-serdtsa/",
+      "to": "/catalog/pechene/pechene-serdechki",
+      "status": 500
+    },
+    {
+      "from": "/company",
+      "to": "/help/company",
+      "status": 500
+    },
+    {
+      "from": "/company/",
+      "to": "/help/company",
+      "status": 500
+    },
+    {
+      "from": "/help/company/",
+      "to": "/help/company",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-novyy-god/",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-novyy-god/novogodnie-kapkeyki/",
+      "to": "/catalog/podarki-na-novyy-god/novogodnie-kapkeyki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-novyy-god/novogodnie-makaruny/",
+      "to": "/catalog/podarki-na-novyy-god/novogodnie-makaruny",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-novyy-god/novogodnie-pryaniki-pechene/",
+      "to": "/catalog/podarki-na-novyy-god/novogodnie-pryaniki-pechene",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-vsekh-vlyublennykh/",
+      "to": "/catalog/podarki-na-den-vsekh-vlyublennykh",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-vsekh-vlyublennykh/nabory-kapkeykov-2/",
+      "to": "/catalog/podarki-na-den-vsekh-vlyublennykh/nabory-kapkeykov-2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-vsekh-vlyublennykh/nabory-makarun-2/",
+      "to": "/catalog/podarki-na-den-vsekh-vlyublennykh/nabory-makarun-2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarok-na-23-fevralya/",
+      "to": "/catalog/podarok-na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarok-na-23-fevralya/nabory-kapkeykov/",
+      "to": "/catalog/podarok-na-23-fevralya/nabory-kapkeykov",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarok-na-23-fevralya/nabory-makarun/",
+      "to": "/catalog/podarok-na-23-fevralya/nabory-makarun",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarok-na-23-fevralya/pechene-na-23-fevralya/",
+      "to": "/catalog/podarok-na-23-fevralya/pechene-na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-8-marta/",
+      "to": "/catalog/podarki-na-8-marta",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-8-marta/nabory-kapkeykov-1/",
+      "to": "/catalog/podarki-na-8-marta/nabory-kapkeykov-1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-8-marta/nabory-makarun-1/",
+      "to": "/catalog/podarki-na-8-marta/nabory-makarun-1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pashalnye-sladosti/",
+      "to": "/catalog/pashalnye-sladosti",
+      "status": 500
+    },
+    {
+      "from": "/catalog/den-znaniy-1-sentyabrya/",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/den-znaniy-1-sentyabrya/uchenikam/",
+      "to": "/catalog/den-znaniy-1-sentyabrya/uchenikam",
+      "status": 500
+    },
+    {
+      "from": "/catalog/den-znaniy-1-sentyabrya/uchitelyam/",
+      "to": "/catalog/den-znaniy-1-sentyabrya/uchitelyam",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-uchitelya/",
+      "to": "/catalog/podarki-na-den-uchitelya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-uchitelya/kapkeyki-na-den-uchitelya/",
+      "to": "/catalog/podarki-na-den-uchitelya/kapkeyki-na-den-uchitelya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-uchitelya/makaruny-na-den-uchitelya/",
+      "to": "/catalog/podarki-na-den-uchitelya/makaruny-na-den-uchitelya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-halloween/",
+      "to": "/catalog/podarki-na-halloween",
+      "status": 500
+    },
+    {
+      "from": "/catalog/podarki-na-den-materi/",
+      "to": "/catalog/podarki-na-den-materi",
+      "status": 500
+    },
+    {
+      "from": "/catalog/vse-deserty-s-logotipom/",
+      "to": "/catalog/vse-deserty-s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/vse-deserty-s-logotipom/makaruny-s-logotipom/",
+      "to": "/catalog/vse-deserty-s-logotipom/makaruny-s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/vse-deserty-s-logotipom/kapkeyki-s-logotipom/",
+      "to": "/catalog/vse-deserty-s-logotipom/kapkeyki-s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/vse-deserty-s-logotipom/pechene-s-logotipom/",
+      "to": "/catalog/vse-deserty-s-logotipom/pechene-s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/vse-deserty-s-logotipom/torty-s-logotipom/",
+      "to": "/catalog/vse-deserty-s-logotipom/torty-s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/deserty-s-fotografiyami/",
+      "to": "/catalog/deserty-s-fotografiyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/deserty-s-fotografiyami/kapkeyki-s-foto-i-nadpisyami/",
+      "to": "/catalog/deserty-s-fotografiyami/kapkeyki-s-foto-i-nadpisyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/deserty-s-fotografiyami/makaruny-s-foto-i-nadpisyami/",
+      "to": "/catalog/deserty-s-fotografiyami/makaruny-s-foto-i-nadpisyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/deserty-s-fotografiyami/pechene-s-foto-i-nadpisyami/",
+      "to": "/catalog/deserty-s-fotografiyami/pechene-s-foto-i-nadpisyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/",
+      "to": "/catalog/makaruny",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/makaruny-po-tsvetam-i-vkusam/",
+      "to": "/catalog/makaruny/makaruny-po-tsvetam-i-vkusam",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/nabory-assorti/",
+      "to": "/catalog/makaruny/nabory-assorti",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/na-den-rozhdeniya/",
+      "to": "/catalog/makaruny/na-den-rozhdeniya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/s-vashimi-foto-i-nadpisyami-1/",
+      "to": "/catalog/makaruny/s-vashimi-foto-i-nadpisyami-1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/s-logotipom-dlya-kompaniy_1/",
+      "to": "/catalog/makaruny/s-logotipom-dlya-kompaniy_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/universalnye-nabory-makarunov/",
+      "to": "/catalog/makaruny/universalnye-nabory-makarunov",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/dlya-mamy/",
+      "to": "/catalog/makaruny/dlya-mamy",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/lyubov/",
+      "to": "/catalog/makaruny/lyubov",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/dlya-muzhchin/",
+      "to": "/catalog/makaruny/dlya-muzhchin",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-14-fevralya/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-14-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-shkolnye-prazdniki_1/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-shkolnye-prazdniki_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-khellouin/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-khellouin",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-novyy-god/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-8-marta/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-8-marta",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/kalendarnye-prazdniki/na-paskhu/",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-paskhu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/makaruny/na-svadbu_1/",
+      "to": "/catalog/makaruny/na-svadbu_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/",
+      "to": "/catalog/kapkeyki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/po-tsvetam-i-vkusam/",
+      "to": "/catalog/kapkeyki/po-tsvetam-i-vkusam",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/s-logotipom-dlya-kompaniy/",
+      "to": "/catalog/kapkeyki/s-logotipom-dlya-kompaniy",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/na-svadbu_2/",
+      "to": "/catalog/kapkeyki/na-svadbu_2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/s-vashimi-foto-i-nadpisyami/",
+      "to": "/catalog/kapkeyki/s-vashimi-foto-i-nadpisyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/universalnye-nabory-kapkeykov/",
+      "to": "/catalog/kapkeyki/universalnye-nabory-kapkeykov",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/na-den-rozhdeniya_1/",
+      "to": "/catalog/kapkeyki/na-den-rozhdeniya_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/s-yagodami/",
+      "to": "/catalog/kapkeyki/s-yagodami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/dlya-detey/",
+      "to": "/catalog/kapkeyki/dlya-detey",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/dlya-mamy_1/",
+      "to": "/catalog/kapkeyki/dlya-mamy_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-novyy-god_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-novyy-god_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-14-fevralya_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-14-fevralya_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-23-fevralya_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-23-fevralya_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-8-marta_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-8-marta_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-paskhu_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-paskhu_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-shkolnye-prazdniki/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-shkolnye-prazdniki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-khellouin_1/",
+      "to": "/catalog/kapkeyki/kalendarnye-prazdniki_1/na-khellouin_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/dlya-muzhchin_1/",
+      "to": "/catalog/kapkeyki/dlya-muzhchin_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/kapkeyki/lyubov_1/",
+      "to": "/catalog/kapkeyki/lyubov_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/",
+      "to": "/catalog/pechene",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/s-vashimi-foto-i-nadpisyami-2/",
+      "to": "/catalog/pechene/s-vashimi-foto-i-nadpisyami-2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/nabory_2/",
+      "to": "/catalog/pechene/nabory_2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/s-logotipom-dlya-kompaniy_2/",
+      "to": "/catalog/pechene/s-logotipom-dlya-kompaniy_2",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/pechene-serdechki/",
+      "to": "/catalog/pechene/pechene-serdechki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/figurnoe/",
+      "to": "/catalog/pechene/figurnoe",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/na-svadbu_3/",
+      "to": "/catalog/pechene/na-svadbu_3",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pechene/nabory-pechenya-na-23-fevralya/",
+      "to": "/catalog/pechene/nabory-pechenya-na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/torty/",
+      "to": "/catalog/torty",
+      "status": 500
+    },
+    {
+      "from": "/catalog/torty/dlya-detey_1/",
+      "to": "/catalog/torty/dlya-detey_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/torty/na-svadbu/",
+      "to": "/catalog/torty/na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/torty/raznye-tematiki/",
+      "to": "/catalog/torty/raznye-tematiki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/torty/s-logotipom/",
+      "to": "/catalog/torty/s-logotipom",
+      "status": 500
+    },
+    {
+      "from": "/catalog/piramidy-s-desertami_1/",
+      "to": "/catalog/piramidy-s-desertami_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/beze/",
+      "to": "/catalog/beze",
+      "status": 500
+    },
+    {
+      "from": "/catalog/keyk-popsy/",
+      "to": "/catalog/keyk-popsy",
+      "status": 500
+    },
+    {
+      "from": "/catalog/marshmellou/",
+      "to": "/catalog/marshmellou",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/",
+      "to": "/catalog/sladkie-podarochnye-nabory",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-den-rozhdeniya/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-den-rozhdeniya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-svadbu/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-1-sentyabrya/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-s-fotografiyami/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-s-fotografiyami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabor-desertov-assorti/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabor-desertov-assorti",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-lyubimykh/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-lyubimykh",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-mamy/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-mamy",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/universalnye-nabory/",
+      "to": "/catalog/sladkie-podarochnye-nabory/universalnye-nabory",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-muzhchin/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-dlya-muzhchin",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-khellouin/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-khellouin",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-14-fevralya/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-14-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-23-fevralya/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-8-marta/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-8-marta",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-den-uchitelya/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-den-uchitelya",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/novogodnie-nabory/",
+      "to": "/catalog/sladkie-podarochnye-nabory/novogodnie-nabory",
+      "status": 500
+    },
+    {
+      "from": "/catalog/sladkie-podarochnye-nabory/nabory-na-paskhu/",
+      "to": "/catalog/sladkie-podarochnye-nabory/nabory-na-paskhu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pirozhnye/",
+      "to": "/catalog/pirozhnye",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pirozhnye/ponchiki/",
+      "to": "/catalog/pirozhnye/ponchiki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pirozhnye/keyk-bolly/",
+      "to": "/catalog/pirozhnye/keyk-bolly",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pirozhnye/korzinochki/",
+      "to": "/catalog/pirozhnye/korzinochki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/pirozhnye/profitroli/",
+      "to": "/catalog/pirozhnye/profitroli",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/",
+      "to": "/catalog/svadebnye-deserty",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/svadebnye-torty/",
+      "to": "/catalog/svadebnye-deserty/svadebnye-torty",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/piramidy-s-desertami/",
+      "to": "/catalog/svadebnye-deserty/piramidy-s-desertami",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/makaruny-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/makaruny-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/kapkeyki-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/kapkeyki-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/pechene-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/pechene-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/keyk-popsy-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/keyk-popsy-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/marshmellou-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/marshmellou-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/svadebnye-deserty/mini-ponchiki-na-svadbu/",
+      "to": "/catalog/svadebnye-deserty/mini-ponchiki-na-svadbu",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/",
+      "to": "/catalog/upakovka-dekor-i-podstavki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/makaruny_1/",
+      "to": "/catalog/upakovka-dekor-i-podstavki/makaruny_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/kapkeyki_1/",
+      "to": "/catalog/upakovka-dekor-i-podstavki/kapkeyki_1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/dekor-upakovki/",
+      "to": "/catalog/upakovka-dekor-i-podstavki/dekor-upakovki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/kapsuly-bumazhnye-1/",
+      "to": "/catalog/upakovka-dekor-i-podstavki/kapsuly-bumazhnye-1",
+      "status": 500
+    },
+    {
+      "from": "/catalog/upakovka-dekor-i-podstavki/piramidy-i-podstavki/",
+      "to": "/catalog/upakovka-dekor-i-podstavki/piramidy-i-podstavki",
+      "status": 500
+    },
+    {
+      "from": "/catalog/",
+      "to": "/catalog",
+      "status": 500
+    },
+    {
+      "from": "/podarki-na-novii-god/",
+      "to": "/catalog/sladkie-podarochnye-nabory/novogodnie-nabory",
+      "status": 500
+    },
+    {
+      "from": "/product/novogodnyaya-podarochnaya-korzina-1",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/product/novogodnyaya-podarochnaya-korzina-2",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/product/novogodnyaya-podarochnaya-korzina-3",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-figurnogo-shokolada-muzhskoy-den",
+      "to": "/catalog/pechene",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-figurnogo-shokolada-s-23-fevralya",
+      "to": "/catalog/pechene",
+      "status": 500
+    },
+    {
+      "from": "/product/shkolnyy-nabor-makarun-16-sht",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/shkolnyy-nabor-makarun-9-sht",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarun-klassnomu-uchitelyu-4-sht",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarun-klassnomu-uchitelyu-6-sht",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-s-kremom-s-nachalom-uchebnogo-goda-9-sht",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-kapkeykov-s-yagodami-s-dnem-uchitelya-",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarun-god-drakona-4-sht",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-s-zolotym-i-chernym-kremom-12-sht",
+      "to": "/catalog/podarki-na-novyy-god",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-snegovichki-9-sht",
+      "to": "/product/makaruny-schastlivogo-novogo-goda-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-1-sentyabrya-6-sht-mastika",
+      "to": "/catalog/den-znaniy-1-sentyabrya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-figurnogo-shokolada-instrumenty",
+      "to": "catalog/pechene",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-figrnogo-shikolada-pistolet-patrony",
+      "to": "catalog/pechene",
+      "status": 500
+    },
+    {
+      "from": "/product/imbirnyy-pryanik-s-novym-godom-simvol-goda",
+      "to": "/product/pechene-schastlivogo-novogo-goda",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-novogodnego-pechenya-2-santa-i-elka",
+      "to": "/product/novogodniy-pryanik-s-simvolom-goda",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-personazhi-khellouina-16-sht",
+      "to": "/product/makaruny-halloween-party-16-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mamochke-s-kremom-i-mastikoy-9-sht",
+      "to": "/product/kapkeyki-s-yagodami-mamule-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-beze-kapkeykov-i-makarunov-mart",
+      "to": "/catalog/podarki-na-den-materi",
+      "status": 500
+    },
+    {
+      "from": "/product/makaroni-ty-dlya-menya-kak-16-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-14-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarunov-lyublyu-6-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-14-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarunov-o-lyubvi-3-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-14-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-to-chto-nravitsya-6-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-dzhentlmenu-9-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-segodnya-mozhno-16-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-to-chto-nravitsya-9-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mastika-samomu-na-23-fevralya-6-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-s-logotipom-na-23-fevralya-6-sht",
+      "to": "/catalog/makaruny/kalendarnye-prazdniki/na-23-fevralya",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mastika-ves-mir-dlya-tebya-3-sht-111",
+      "to": "/product/kapkeyki-frantsuzskiy-potseluy-3-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mastika-dlya-nezamenimoy-3-sht",
+      "to": "/product/kapkeyki-frantsuzskiy-potseluy-3-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-tropicheskiy-park-3-sht",
+      "to": "/product/kapkeyki-frantsuzskiy-potseluy-3-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mastika-s-8-marta-3-sht",
+      "to": "/product/kapkeyki-frantsuzskiy-potseluy-3-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-pozdravlyaem-s-8-marta-4-sht",
+      "to": "/product/makaruny-k-8-marta-tsvety-dlya-krasavitsy-4-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-dlya-samoy-stilnoy-4-sht",
+      "to": "/product/makaruny-k-8-marta-tsvety-dlya-krasavitsy-4-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarunov-kosmos-9-sht",
+      "to": "/product/makaruny-s-14-fevralya-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-animals-na-8-marta-9-sht",
+      "to": "/product/nabor-makarunov-vesennyaya-melodiya-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-stikery-na-8-marta-9-sht",
+      "to": "/product/makaruny-na-8-marta-dlya-nee-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-mastika-dlya-nezamenimoy-9-sht",
+      "to": "/product/kapkeyki-s-yagodami-s-pozhelaniyami-9-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/kapkeyki-dlya-vsegda-pozitivnoy-12-sht",
+      "to": "/product/kapkeyki-florentsiya-s-kremom-i-mastikoy-12-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-s-8-marta-16-sht",
+      "to": "/product/makaruny-vesennyaya-melodiya-16-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-s-8-marta-16-sht-classic",
+      "to": "/product/makaruny-vesna-16-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-nastoyashchemu-muzhchine-16-sht",
+      "to": "/product/makaruny-s-dnem-nastoyashchikh-muzhchin-16-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/makaruny-kamasutra-16-sht",
+      "to": "/product/makaruny-emodzi-dlya-parnya-16-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-pryanikov-muzhskoy-den-4-sht",
+      "to": "/product/nabor-pechenya-na-23-fevralya-3-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarunov-god-loshadi-2-sht",
+      "to": "/product/nabor-makarunov-god-ognennoy-kozy-2-sht",
+      "status": 500
+    },
+    {
+      "from": "/product/nabor-makarunov-god-loshadi-3-sht",
+      "to": "/product/nabor-makarunov-god-ognennoy-kozy-3-sht",
+      "status": 500
+    }
+  ]
+}

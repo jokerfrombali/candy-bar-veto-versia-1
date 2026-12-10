@@ -1,0 +1,29 @@
+{
+  "success": true,
+  "message": "dataReceived",
+  "data": {
+    "slides": [
+      {
+        "name": "Новый год",
+        "link": "https://candybar.ru/catalog/podarki-na-novyy-god",
+        "buttonLink": "",
+        "buttonText": "",
+        "imageDesktop": "/upload/iblock/665/3rvyd8epma1azwy5b7d1e5sfv51p3phu.jpg",
+        "imageTablet": "/upload/iblock/1be/rhg852m3qrscuhp0xlqnljc3cp69r3r4.jpg",
+        "imageMobile": "/upload/iblock/768/mo42tif9rd1hwxpy1r5tbtvlu3e60ua0.jpg",
+        "sort": 90
+      },
+      {
+        "name": "Ваш логотип",
+        "link": "/catalog/vse-deserty-s-logotipom",
+        "buttonLink": "/catalog/vse-deserty-s-logotipom",
+        "buttonText": "Перейти",
+        "imageDesktop": "/upload/iblock/b8f/h758fn2lm8yaunmehosw1hkyw31fycwe.jpg",
+        "imageTablet": "/upload/iblock/504/jj8u1vw0g3nnzu8i5gyn6ox7zpgrclqq.jpg",
+        "imageMobile": "/upload/iblock/aed/ex4g42168yryraw55xx4uaqlwm6gtiob.jpg",
+        "sort": 100
+      }
+    ],
+    "total": 2
+  }
+}
